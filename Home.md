@@ -30,6 +30,5 @@ Développement des mouvements du joueur.
 * Amélioration des mouvements et distinction mouvement aériens et terrestres
 *  Aide au développement du multi-joueur
 
-# Antonin Pureur
 
 
