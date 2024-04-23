@@ -10,3 +10,4 @@ Gestion de connections, suivi des mouvements des joueurs
 - Environnement
 - Téléportation
 - Gestion évènements
+- Ambiance sonore
