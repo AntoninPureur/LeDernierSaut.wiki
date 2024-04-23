@@ -6,7 +6,7 @@
 
 Bien que grandement inexpérimenté avec le domaine de l'informatique spatiale, je suis un grand fana de jeux vidéos en tout genre et apprécie grandement les jeux de réalités virtuelles ! La conception de ce jeu sous unity est pour moi une l'occasion d'expérimenter l'envers du décors de la conception de jeux vidéos et de diversifier mes compétences acquises lors de mon séjours d'étude à l'UQAC.
 
-#Fonctionnalités implémentés
+# Fonctionnalités implémentés
 - Multijoueur sur plusieurs clients
 - Mouvement
 - Environnement
