@@ -4,6 +4,7 @@ Bienvenue sur le Wiki du Dernier Plongeon ! Sautez à votre ~~fin~~ faim seul ou
 
 # Fonctionnalités implémentés
 - Multijoueur sur plusieurs clients
+
 Gestion de connections, suivi des mouvements des joueurs
 - Mouvement de chute
 - Mouvement stick
