@@ -8,5 +8,5 @@ Bienvenue sur le Wiki du Dernier Plongeon ! Sautez à votre ~~fin~~ faim seul ou
 - Mouvement stick
 - Environnement
 - Téléportation
-- Gestion évènements
+- Gestion évènements : Remplissage piscine
 - Ambiance sonore
